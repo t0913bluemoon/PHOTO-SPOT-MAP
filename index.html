@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>PHOTO SPOT LOG</title>
+<title>PHOTO SPOT LOG｜撮影スポット記録</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +15,7 @@
 
 <header class="app-bar">
   <div class="app-bar-top">
-    <h1 class="app-title">PHOTO SPOT LOG</h1>
+    <h1 class="app-title">PHOTO SPOT LOG<span class="app-subtitle">撮影スポット記録</span></h1>
     <p class="app-stats">
       <span id="totalCount">0</span>件登録<span class="stats-sep">/</span><span id="visitedCount">0</span>件撮影済み
     </p>
@@ -22,9 +23,9 @@
 
   <nav class="filter-tabs" id="filterTabs" aria-label="カテゴリで絞り込み">
     <button class="tab is-active" data-filter="all">すべて</button>
-    <button class="tab tab-rail" data-filter="rail">🚃 鉄道</button>
-    <button class="tab tab-bus" data-filter="bus">🚌 バス</button>
-    <button class="tab tab-flower" data-filter="flower">🌸 花・風景</button>
+    <button class="tab tab-rail" data-filter="rail"><span class="tab-dot" aria-hidden="true"></span>鉄道</button>
+    <button class="tab tab-bus" data-filter="bus"><span class="tab-dot" aria-hidden="true"></span>バス</button>
+    <button class="tab tab-flower" data-filter="flower"><span class="tab-dot" aria-hidden="true"></span>花・風景</button>
   </nav>
 </header>
 
@@ -111,9 +112,9 @@
 
       <p class="add-label">カテゴリ<span class="req">必須</span></p>
       <div class="add-category-chips" id="addCategoryChips">
-        <button type="button" class="tab tab-rail" data-category="rail">🚃 鉄道</button>
-        <button type="button" class="tab tab-bus" data-category="bus">🚌 バス</button>
-        <button type="button" class="tab tab-flower" data-category="flower">🌸 花・風景</button>
+        <button type="button" class="tab tab-rail" data-category="rail"><span class="tab-dot" aria-hidden="true"></span>鉄道</button>
+        <button type="button" class="tab tab-bus" data-category="bus"><span class="tab-dot" aria-hidden="true"></span>バス</button>
+        <button type="button" class="tab tab-flower" data-category="flower"><span class="tab-dot" aria-hidden="true"></span>花・風景</button>
       </div>
 
       <label class="add-label" for="addLine">路線・系統名</label>

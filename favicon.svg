@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect x="8" y="8" width="496" height="496" rx="96" fill="#e9dfc9"/>
+<rect x="76" y="96" width="360" height="320" rx="18" fill="#ffffff" stroke="#3B2A1E" stroke-width="10"/>
+<rect x="104" y="124" width="304" height="208" fill="#bcd3e8"/>
+<circle cx="340" cy="182" r="34" fill="#f2b705"/>
+<path d="M104 332 L220 210 L292 282 L348 228 L408 332 Z" fill="#4a6b4f"/>
+<path d="M220 210 l28 30 -56 0 Z" fill="#ffffff"/>
+<text x="256" y="392" text-anchor="middle" font-family="'Noto Sans CJK JP',sans-serif" font-size="38" font-weight="700" fill="#3B2A1E" letter-spacing="3">PHOTO SPOT</text>
+</svg>
